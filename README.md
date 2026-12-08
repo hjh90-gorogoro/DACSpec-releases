@@ -25,3 +25,10 @@ Open the [latest release](../../releases/latest) and download the file for your 
 Nothing to install: each file contains everything, OCR included. The Windows and Linux files unpack themselves to a temporary folder on every start, so they take a few seconds to open.
 
 For the Raman matching tab, choose your reference library folder in the tab (it is remembered), or put a `raman_library` folder next to `DACSpec.exe` / `DACSpec.app`.
+
+## Manual (Korean)
+
+- `MANUAL_KO.html`: the full user manual, tab by tab.
+- `TUTORIAL_KO.html`: a step-by-step tutorial with screenshots.
+
+Download them from the **Assets** of the [latest release](../../releases/latest) (or from the [`manual`](manual) folder here) and open them in a web browser. Each file is self-contained, pictures included, so it works offline. GitHub shows the HTML source if you click the file in this repository, so download it instead.
