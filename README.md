@@ -28,7 +28,9 @@ For the Raman matching tab, choose your reference library folder in the tab (it 
 
 ## Manual (Korean)
 
-- `MANUAL_KO.html`: the full user manual, tab by tab.
-- `TUTORIAL_KO.html`: a step-by-step tutorial with screenshots.
+Read them online:
 
-Download them from the **Assets** of the [latest release](../../releases/latest) (or from the [`manual`](manual) folder here) and open them in a web browser. Each file is self-contained, pictures included, so it works offline. GitHub shows the HTML source if you click the file in this repository, so download it instead.
+- [User manual](https://hjh90-gorogoro.github.io/DACSpec-releases/manual/MANUAL_KO.html): every tab, explained in full.
+- [Tutorial](https://hjh90-gorogoro.github.io/DACSpec-releases/manual/TUTORIAL_KO.html): step by step, with screenshots.
+
+To read them offline, download `MANUAL_KO.html` and `TUTORIAL_KO.html` from the **Assets** of the [latest release](../../releases/latest) and open them in a web browser. Each file is self-contained, pictures included.
