@@ -1,13 +1,13 @@
 # DACSpec
 
-Desktop app for high-pressure (diamond anvil cell) spectroscopy:
+**DACSpec** is a desktop app for spectroscopy in high-pressure experiments with the diamond anvil cell (DAC). It brings the routine analysis steps of a beamtime or lab session into one program:
 
-- **Image / Extraction:** extract a spectrum from a figure image (OCR reads the x axis).
-- **Ruby pressure:** fit the ruby R1/R2 lines and calculate pressure.
-- **Diamond edge:** pressure from the diamond Raman edge.
-- **Raman fitting:** baseline, peak finding and peak fitting.
-- **Raman matching:** rank reference spectra against a measured spectrum.
-- **Stack / Heatmap:** stack many spectra and follow peaks with pressure.
+- **Pressure calibration:** fit the ruby R1/R2 fluorescence lines, or use the high-frequency edge of the diamond Raman band, and get the pressure.
+- **Raman analysis:** subtract the background, find peaks and fit them with Gaussian, Lorentzian, pseudo-Voigt or Voigt profiles. Then rank reference spectra from your own library against the measured spectrum.
+- **Compression series:** stack many spectra or show them as a heatmap, and follow how each peak shifts with pressure.
+- **Spectra from figures:** extract a spectrum from a published figure image. OCR reads the axis values.
+
+DACSpec runs on Windows, macOS and Linux with nothing to install. Results can be exported as CSV files and high-resolution figures.
 
 This repository holds the downloads only. The source code is not published here.
 
